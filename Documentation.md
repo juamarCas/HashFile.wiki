@@ -43,5 +43,14 @@ WantedBy=multi-user.target
 ```
 config the --input_file parameter value to match your file.
 
-
+## REST API
+The rest API is installed in the following route
+```
+/usr/bin/HashAPI
+```
+to run it, the user have to access its virtual environment
+```
+source /usr/bin/hashapi-env/bin/activate
+```
+it runs at port 8000.
 
