@@ -54,3 +54,14 @@ source /usr/bin/hashapi-env/bin/activate
 ```
 it runs at port 8000.
 
+it consists only in the following post rout:
+post _/hash/{hashType}_
+
+where the hashType has to be one of the valid hash algorithms mentioned before.
+
+example of the petition:
+```
+curl -L -X  POST -F "file=@/path/to/file" http://localhost:8000/hash/md5/
+
+```
+
